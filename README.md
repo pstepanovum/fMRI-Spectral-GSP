@@ -63,7 +63,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/yourusername/brain-gsp-analysis.git
-cd brain-gsp-analysis
+cd fMRI-Spectral-GSP
 ```
 
 Install required packages:
