@@ -1,0 +1,17 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+
+*.nii
+*.nii.gz
+data/HCP_Data/
+HCP_Data/
+
+results/mat_files/*.mat
+
+# Local configuration
+.env
